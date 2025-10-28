@@ -14,7 +14,7 @@ Track your daily Naam Japa progress with NamoJappa - a spiritual habit-tracking 
 
 ## Tech Stack
 
-- **Frontend**: React.js with TypeScript
+- **Frontend**: React.js with Javascript
 - **Styling**: Tailwind CSS
 - **Backend**: Firebase (Authentication, Firestore, Hosting)
 - **Build Tool**: Vite
